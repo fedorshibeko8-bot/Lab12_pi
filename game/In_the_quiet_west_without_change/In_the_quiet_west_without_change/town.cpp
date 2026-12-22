@@ -7,6 +7,7 @@ void town() {
 	cout << "2. Железнодорожная станция" << endl;
 	cout << "3. Офис шерифа" << endl;
 	cout << "4. Водонапорная башня" << endl;
+	cout<<"5. Колодец на центральной площади"<<endl;
 	cin >> a;
 	switch (a) {
 	case 1:
@@ -20,6 +21,9 @@ void town() {
 		break;
 	case 4:
 		water_tower();
+		break;
+	case 5:
+		well_water_pump();
 		break;
 	}
 }
