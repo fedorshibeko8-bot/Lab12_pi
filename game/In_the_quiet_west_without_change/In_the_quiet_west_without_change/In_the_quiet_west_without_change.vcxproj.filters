@@ -39,6 +39,9 @@
     <ClCompile Include="Doctor%27s_office.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
+    <ClCompile Include="ending.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
     <ClCompile Include="Sheriff%27s_office_and_jail.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>

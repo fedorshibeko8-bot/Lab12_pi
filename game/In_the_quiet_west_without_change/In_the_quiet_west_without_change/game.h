@@ -3,6 +3,7 @@
 
 using namespace std;
 
+// Функции локаций.
 void abandoned_mine();
 void bandit_hideout();
 void bank();
@@ -25,16 +26,69 @@ void undertakers_office();
 void water_tower();
 void well_water_pump();
 void opening();
+
+// Функции финала и концовок.
+void final_scene();
+void leave_confirm();
+
+// Общие функции.
 void clearScreen();
 void Italic(string text);
-void say(const string& who, const string& text);
-extern int Doctors_office;
-extern int Abandoded_mine;
-extern int Bandit_hideout;
-extern int Blacksmith;
-extern int StableCorral;
-extern int Freight_warehouse;
-extern int town0;
-extern int saloon0;
-extern string hname;
-extern int a;
+void say(string who, string text);
+int readChoice();
+void pauseGame();
+void showStatus();
+void showInventory();
+void printTime();
+void addTime(int h);
+void exitGame();
+
+// ASCII-иллюстрации (только печать, без пауз).
+void printHellGateArt();
+void printTitleArt();
+void printStationArt();
+void printTownArt();
+void printBankArt();
+void printSaloonArt();
+void printSlotArt();
+void printBridgeArt();
+void printBootHillArt();
+void printMineArt();
+void printChurchArt();
+int countEvidence();
+bool allEvidence();
+
+// Состояние игры.
+extern int money;
+extern int day;
+extern int hour;
+extern bool hasLantern;
+extern bool hasSheriffPermit;
+extern bool workedToday;
+extern bool mineSearched;
+extern bool campSearched;
+extern bool hasHorse;
+extern int debt;
+extern bool horseShoed;
+extern bool hasBrotherBook;
+extern bool hasMineMap;
+extern bool hasGrayLedger;
+extern bool hasGraveProof;
+extern bool heardDoctor;
+extern bool heardUndertaker;
+extern bool heardPastor;
+extern bool heardBlacksmith;
+extern bool sawTower;
+extern bool tastedWater;
+extern bool sawBridge;
+extern bool crowKnows;
+extern bool samSent;
+extern bool peteKnows;
+extern bool stationTalked;
+extern bool stableUnlocked;
+extern bool churchUnlocked;
+extern bool sheriffUnlocked;
+extern bool pressUnlocked;
+extern bool blacksmithUnlocked;
+extern bool bridgeUnlocked;
+extern bool mineUnlocked;
